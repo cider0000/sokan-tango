@@ -1,6 +1,6 @@
 // 総監 単語帳のサービスワーカー。アプリのファイルを端末に保存し、通信のない場所でも開けるようにする。
 // 学習記録と単語帳の内容には、触れない（それらは、ブラウザの保存領域にある）。
-const CACHE = 'sokan-kw-7d47ab35d59e';
+const CACHE = 'sokan-kw-432df7420957';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
